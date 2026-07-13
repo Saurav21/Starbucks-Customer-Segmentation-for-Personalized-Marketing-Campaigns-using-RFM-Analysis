@@ -71,6 +71,7 @@ The dataset contains customer ordering behavior, including transaction history, 
 
 ```
 ├── Customer_Segmentation_using_RFM_Analysis.ipynb
+├── requirements.txt
 ├──  data/
 ├── README.md
 ```
